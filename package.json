@@ -1,0 +1,11 @@
+{
+  "name": "strategic-testing-timeline",
+  "version": "1.0.0",
+  "description": "Strategic Testing Timeline Planner - SPA for security testing scheduling",
+  "scripts": {
+    "test": "node test-workflow.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0"
+  }
+}
